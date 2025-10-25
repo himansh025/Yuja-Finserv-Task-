@@ -17,7 +17,6 @@ from .serializers import (
 class CustomerViewSet(viewsets.ModelViewSet):
     """
     ViewSet for Customer CRUD operations.
-    Supports: GET, POST, PUT, PATCH, DELETE
     """
     queryset = Customer.objects.all()
     serializer_class = CustomerSerializer
@@ -27,7 +26,6 @@ class CustomerViewSet(viewsets.ModelViewSet):
 class ProductViewSet(viewsets.ModelViewSet):
     """
     ViewSet for Product CRUD operations.
-    Supports: GET, POST, PUT, PATCH, DELETE
     """
     queryset = Product.objects.all()
     serializer_class = ProductSerializer
@@ -37,7 +35,6 @@ class ProductViewSet(viewsets.ModelViewSet):
 class OrderViewSet(viewsets.ModelViewSet):
     """
     ViewSet for Order CRUD operations with nested items.
-    Supports: GET, POST, PUT, PATCH, DELETE
     Optimized with select_related and prefetch_related.
     """
     permission_classes = [IsAuthenticated]
